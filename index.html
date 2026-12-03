@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>O Esquadrão de Elite | Links oficiais</title>
+<meta name="description" content="Links oficiais do Esquadrão de Elite: cursos completos e intensivos para os TRTs, suporte e redes sociais com o Prof. Thallius.">
+<meta name="theme-color" content="#050b24">
+<meta property="og:title" content="O Esquadrão de Elite | Links oficiais">
+<meta property="og:description" content="Cursos completos e intensivos para os TRTs com o Prof. Thallius.">
+<meta property="og:image" content="img/hero-1280.webp">
+<link rel="icon" href="img/favicon.png">
+<link rel="preload" href="img/hero-1920.webp" as="image" type="image/webp" imagesrcset="img/hero-1280.webp 1280w, img/hero-1920.webp 1920w" imagesizes="(max-width:899px) 190vw, 1500px" fetchpriority="high">
+<link rel="preload" href="fonts/archivo-600.woff" as="font" type="font/woff" crossorigin>
+<link rel="preconnect" href="https://lp.oesquadraodeelite.com.br">
+<style>
+@font-face{font-family:Archivo;font-weight:400;src:url(fonts/archivo-400.woff) format("woff");font-display:swap}
+@font-face{font-family:Archivo;font-weight:600;src:url(fonts/archivo-600.woff) format("woff");font-display:swap}
+@font-face{font-family:Archivo;font-weight:800;src:url(fonts/archivo-800.woff) format("woff");font-display:swap}
+:root{--bg:#040920;--navy:#0b1a52;--navy2:#13287a;--blue:#1a6dff;--mint:#13e2ff;--mint2:#9fe9ff;--g:linear-gradient(90deg,#13e2ff,#1a6dff);--gt:linear-gradient(90deg,#13e2ff,#4f9bff,#9fe9ff,#13e2ff);--f:"degular","Degular",Archivo,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;--fd:"degular-display","Degular Display","degular","Degular",Archivo,system-ui,sans-serif;--ink:#e9efff;--mute:#93a3cf;--line:rgba(140,180,255,.16)}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+html{background:var(--bg);-webkit-text-size-adjust:100%}
+body{font-family:var(--f);overflow-x:clip;color:var(--ink);background:radial-gradient(1200px 700px at 50% 0,#0a1650 0,transparent 70%),var(--bg);min-height:100vh;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img,svg,canvas{display:block}
+
+/* ============ HERO (camadas da arte original) ============ */
+.hero{position:relative;overflow:hidden;isolation:isolate;--sw:min(max(100vw,1300px),165vh);height:calc(var(--sw)*.5625*.8);background:radial-gradient(70% 90% at 50% 35%,#0d1d66,#060d30 70%)}
+@media(max-width:899px){.hero{--sw:190vw}.stage{margin-left:calc(var(--sw)*.013)}}
+.stage{position:absolute;left:50%;top:-2%;width:var(--sw);aspect-ratio:16/9;translate:-50% 0;-webkit-mask:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}
+@media(max-width:899px){.stage{-webkit-mask:none;mask:none;top:-3%}}
+.stage>*{position:absolute}
+.base{inset:0;width:100%;height:100%}
+.L{display:block;height:auto}
+.fg{z-index:3}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:26%;z-index:6;background:linear-gradient(transparent,var(--bg) 92%);pointer-events:none}
+
+/* selos flutuando (recortes da arte) */
+.bd{z-index:5;animation:float 5s ease-in-out infinite;filter:drop-shadow(0 6px 14px rgba(0,0,0,.35))}
+.bd.b2{animation-delay:-1.4s}.bd.b3{animation-delay:-2.6s}.bd.b4{animation-delay:-3.6s}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-.35%)}}
+.bd.b1{animation-name:float1}@keyframes float1{0%,100%{transform:translateY(0)}50%{transform:translateY(-6%)}}
+.bd.b2{animation-name:float2}@keyframes float2{0%,100%{transform:translateY(0)}50%{transform:translateY(-6%)}}
+.bd.b3,.bd.b4{animation-name:float3}@keyframes float3{0%,100%{transform:translateY(0)}50%{transform:translateY(-8%)}}
+
+/* brilhos */
+.pulse{z-index:2;left:30%;top:6%;width:40%;height:72%;border-radius:45%;background:radial-gradient(closest-side,rgba(19,226,255,.45),rgba(47,91,255,.25) 60%,transparent);filter:blur(30px);animation:halo 3.6s ease-in-out infinite}
+@keyframes halo{0%,100%{opacity:.35;transform:scale(.97)}50%{opacity:.9;transform:scale(1.04)}}
+.dust{z-index:2;inset:0;pointer-events:none;overflow:hidden}
+.dust i{position:absolute;bottom:0;width:3px;height:3px;border-radius:50%;background:#b8f5e3;box-shadow:0 0 8px #7fe0c4;opacity:0;animation:up var(--d,9s) linear var(--dl,0s) infinite}
+@keyframes up{0%{opacity:0;transform:translateY(0)}15%{opacity:.9}100%{opacity:0;transform:translateY(-55vh)}}
+
+/* ============ PERFIL ============ */
+.wrap{position:relative;z-index:7;width:min(100% - 32px,540px);margin:calc(var(--sw2)*-.035) auto 0;padding-bottom:96px}
+:root{--sw2:min(max(100vw,1300px),165vh)}@media(max-width:899px){:root{--sw2:190vw}}
+.profile{text-align:center}
+.idrow{display:inline-flex;align-items:center;gap:10px;padding:6px 16px 6px 6px;border-radius:99px;background:rgba(255,255,255,.04);border:1px solid var(--line)}
+.avatar{width:46px;height:46px;flex:none;border-radius:50%;padding:2px;background:conic-gradient(from 200deg,#feda75,#fa7e1e,#d62976,#962fbf,#4f5bd5,#feda75)}
+.avatar img{width:100%;height:100%;border-radius:50%;border:2px solid var(--bg)}
+.handle{display:inline-flex;align-items:center;gap:6px;color:var(--ink);font-weight:800;font-size:16px}
+.handle svg{width:18px;flex:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.bio{color:var(--mute);font-size:14.5px;line-height:1.5;margin:10px auto 0;max-width:400px}
+.socials{display:flex;justify-content:center;gap:10px;margin-top:16px}
+.socials a{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:rgba(255,255,255,.05);border:1px solid var(--line);transition:.25s}
+.socials a:hover{background:rgba(19,226,255,.12);border-color:rgba(19,226,255,.5);transform:translateY(-2px)}
+.socials svg{width:20px}
+
+.lbl{display:flex;align-items:center;gap:12px;margin:34px 0 14px;font-size:11.5px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
+.lbl::before,.lbl::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--line))}
+.lbl::after{background:linear-gradient(270deg,transparent,var(--line))}
+
+/* ============ BANNERS ============ */
+.links{display:grid;gap:14px}
+.card{--a:#2f5bff;position:relative;display:flex;align-items:center;gap:14px;min-height:118px;padding:18px 18px 18px 20px;border-radius:18px;overflow:hidden;isolation:isolate;
+ background:linear-gradient(115deg,#0d1d5c 0,#0a1645 55%,#08113a);border:1px solid rgba(140,180,255,.18);
+ box-shadow:0 14px 34px rgba(0,0,0,.35);transition:transform .35s cubic-bezier(.2,.8,.2,1),border-color .35s,box-shadow .35s}
+.card::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(120% 140% at 100% 0,color-mix(in srgb,var(--a) 45%,transparent),transparent 55%)}
+.card::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;z-index:2;background:linear-gradient(100deg,transparent,rgba(255,255,255,.13),transparent);transform:skewX(-18deg);animation:shine 6s ease-in-out infinite;pointer-events:none}
+.card:nth-child(2)::after{animation-delay:1.2s}.card:nth-child(3)::after{animation-delay:2.4s}.card:nth-child(4)::after{animation-delay:3.6s}
+@keyframes shine{0%,70%{left:-60%}100%{left:130%}}
+.card:hover{transform:translateY(-3px);border-color:color-mix(in srgb,var(--a) 70%,white 10%);box-shadow:0 18px 40px rgba(0,0,0,.4),0 0 30px color-mix(in srgb,var(--a) 30%,transparent)}
+.card .num{position:absolute;right:-6px;bottom:-34px;z-index:-1;font-family:var(--fd);font-size:150px;line-height:1;color:transparent;-webkit-text-stroke:1.5px color-mix(in srgb,var(--a) 55%,transparent);opacity:.5;letter-spacing:-.02em}
+.card .txt{flex:1;min-width:0}
+.tag{display:inline-flex;align-items:center;gap:6px;font-size:10.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--mint);padding:4px 9px;border-radius:99px;background:rgba(19,226,255,.1);border:1px solid rgba(19,226,255,.28)}
+.tag i{width:6px;height:6px;border-radius:50%;background:var(--mint);box-shadow:0 0 8px var(--mint);animation:live 1.6s infinite}
+.card h3{font-family:var(--fd);font-weight:400;font-size:clamp(23px,6.2vw,30px);letter-spacing:.01em;text-transform:uppercase;line-height:1.02;margin:9px 0 4px}
+.card h3 em,.fb h3 em{font-style:normal;white-space:nowrap;background:var(--gt);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:gsh 5s linear infinite}
+.card p{color:#b4c1e6;font-size:13px;line-height:1.4}
+.go{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--g);color:#fff;box-shadow:0 0 0 6px rgba(19,226,255,.1),0 0 22px rgba(19,226,255,.45);transition:transform .35s}
+.card:hover .go{transform:translateX(3px) rotate(-8deg)}
+.go svg{width:18px}
+
+.intens{display:block;padding:20px}
+.intens .num{font-size:120px;bottom:-26px}
+.chips{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:14px}
+.chips a{position:relative;z-index:3;display:flex;flex-direction:column;align-items:center;gap:2px;padding:10px 4px 9px;border-radius:12px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);transition:.25s}
+.chips a b{font-family:var(--fd);font-weight:400;font-size:20px;letter-spacing:.02em;line-height:1}
+.chips a span{font-size:10px;font-weight:600;color:var(--mute);letter-spacing:.08em}
+.chips a:hover{background:rgba(19,226,255,.16);border-color:var(--mint);transform:translateY(-2px)}
+
+.wa{--a:#25d366}
+.wa .go{background:linear-gradient(145deg,#4ee28a,#1fae55);color:#03250f;box-shadow:0 0 0 6px rgba(37,211,102,.1),0 0 22px rgba(37,211,102,.45)}
+.wa .tag{color:#7df0a8;background:rgba(37,211,102,.1);border-color:rgba(37,211,102,.3)}.wa .tag i{background:#4ee28a;box-shadow:0 0 8px #4ee28a}
+.ig{--a:#d62976}
+.ig .go{background:linear-gradient(145deg,#feda75,#d62976 55%,#4f5bd5);color:#fff;box-shadow:0 0 0 6px rgba(214,41,118,.12),0 0 22px rgba(214,41,118,.45)}
+.ig .tag{color:#ff9cc8;background:rgba(214,41,118,.1);border-color:rgba(214,41,118,.32)}.ig .tag i{background:#ff6fae;box-shadow:0 0 8px #ff6fae}
+.ico{position:absolute;right:18px;top:50%;translate:0 -50%;width:110px;opacity:.09;z-index:-1}
+
+/* ============ LOGIN ============ */
+.login{position:absolute;top:18px;right:max(16px,calc((100vw - 1180px)/2));z-index:10;display:inline-flex;align-items:center;gap:9px;padding:10px 18px 10px 14px;border-radius:99px;font-size:13.5px;font-weight:700;letter-spacing:.02em;color:#fff;
+ background:linear-gradient(135deg,rgba(255,255,255,.16),rgba(255,255,255,.04));border:1px solid rgba(255,255,255,.28);-webkit-backdrop-filter:blur(14px) saturate(140%);backdrop-filter:blur(14px) saturate(140%);
+ box-shadow:0 8px 28px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.35),inset 0 -1px 0 rgba(255,255,255,.06);transition:transform .25s,background .25s,border-color .25s}
+.login svg{width:16px}
+.login:hover{transform:translateY(-2px);background:linear-gradient(135deg,rgba(19,226,255,.22),rgba(26,109,255,.12));border-color:rgba(19,226,255,.6)}
+@media(max-width:899px){.login{top:10px;right:10px;gap:6px;padding:6px 11px 6px 9px;font-size:11.5px}.login svg{width:13px}}
+
+/* ============ CURSOS (abas) ============ */
+.cursos{--cy:#13e2ff;--bl:#1a6dff;--grad:linear-gradient(90deg,#00c8f0,#1a6dff);margin-top:6px}
+.chead{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:14px}
+.chead h3{font-family:var(--fd);font-weight:800;font-size:clamp(22px,5.8vw,27px);letter-spacing:-.02em;line-height:1.1}
+.chead h3 span{background:linear-gradient(90deg,#13e2ff,#4f9bff,#9fe9ff,#13e2ff);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:gsh 5s linear infinite}
+@keyframes gsh{to{background-position:300% 0}}
+.chead a{font-size:12px;font-weight:800;color:var(--cy);letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
+.csearch{position:relative;margin-bottom:18px}
+.csearch input{width:100%;height:46px;border-radius:99px;border:1px solid rgba(19,226,255,.25);background:rgba(4,25,63,.8);color:#fff;font:600 14px var(--f);padding:0 46px 0 18px;outline:0;transition:border-color .25s,box-shadow .25s}
+.csearch input::placeholder{color:#7f90bd}
+.csearch input:focus{border-color:var(--cy);box-shadow:0 0 0 4px rgba(19,226,255,.12)}
+.csearch svg{position:absolute;right:16px;top:50%;translate:0 -50%;width:18px;color:var(--cy)}
+.tabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 -16px 10px;padding:8px 16px 14px;scroll-padding:0 16px;scroll-snap-type:x proximity;-webkit-mask:linear-gradient(90deg,transparent,#000 16px,#000 calc(100% - 28px),transparent);mask:linear-gradient(90deg,transparent,#000 16px,#000 calc(100% - 28px),transparent)}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;scroll-snap-align:start;cursor:pointer;border:1px solid rgba(140,180,255,.22);background:rgba(255,255,255,.04);color:#c3cff0;font:700 12.5px var(--f);letter-spacing:.02em;padding:9px 14px;border-radius:99px;transition:.25s}
+.tab:hover{border-color:rgba(19,226,255,.6);color:#fff}
+.tab[aria-selected=true]{background:var(--grad);border-color:transparent;color:#fff;box-shadow:0 6px 18px rgba(26,109,255,.4)}
+.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;min-height:120px}
+.course{display:flex;flex-direction:column;border-radius:16px;overflow:hidden;background:linear-gradient(170deg,#082a5e,#04193f 60%,#020f2a);border:1px solid rgba(19,226,255,.14);transition:transform .3s,border-color .3s,box-shadow .3s;animation:in .5s cubic-bezier(.2,.8,.2,1) both}
+.course:hover{transform:translateY(-3px);border-color:rgba(19,226,255,.55);box-shadow:0 14px 30px rgba(0,0,0,.4),0 0 24px rgba(19,226,255,.18)}
+.cimg{aspect-ratio:16/9;background:#04193f url(img/avatar.webp) center/38% no-repeat;overflow:hidden}
+.cimg img{width:100%;height:100%;object-fit:cover}
+.cbody{display:flex;flex-direction:column;gap:8px;padding:10px 11px 12px;flex:1}
+.cbody h4{font-size:12.5px;font-weight:800;line-height:1.3;color:#eef3ff;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.cbtn{margin-top:auto;display:flex;align-items:center;justify-content:center;gap:6px;height:34px;border-radius:10px;background:var(--grad);color:#fff;font-size:11.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.sk{border-radius:16px;background:linear-gradient(100deg,#061b45 30%,#0b2b66 50%,#061b45 70%);background-size:300% 100%;animation:sk 1.2s linear infinite;aspect-ratio:3/4}
+@keyframes sk{to{background-position:-150% 0}}
+.cmore{display:block;margin:14px auto 0;cursor:pointer;border:1px solid rgba(19,226,255,.4);background:transparent;color:#fff;font:800 13px var(--f);letter-spacing:.06em;text-transform:uppercase;padding:12px 22px;border-radius:99px;transition:.25s}
+.cmore:hover{background:rgba(19,226,255,.12)}
+.cempty{grid-column:1/-1;text-align:center;color:var(--mute);font-size:14px;padding:26px 0}
+@media(min-width:520px){.cgrid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:999px){
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 24px;padding:0;overflow:visible;-webkit-mask:none;mask:none}
+.tab{display:flex;align-items:center;justify-content:center;text-align:center;min-height:36px;padding:6px 10px;border-radius:10px;font-size:10.5px;line-height:1.15;white-space:normal;background:linear-gradient(160deg,rgba(13,29,92,.7),rgba(6,16,52,.8));border-color:rgba(19,226,255,.16)}
+.tab[aria-selected=true]{box-shadow:0 6px 16px rgba(26,109,255,.35)}
+}
+@media(min-width:1000px){.cgrid{grid-template-columns:repeat(4,1fr);gap:18px}.cbody{padding:16px 16px 18px;gap:12px}.cbody h4{font-size:15.5px}.cbtn{height:42px;font-size:12.5px;border-radius:12px}.course{border-radius:20px}.chead h3{font-size:32px}.csearch input{height:54px;font-size:15px}.tab{font-size:13.5px;padding:10px 16px}.tabs{margin:0 0 18px;padding:8px 0 14px;-webkit-mask:none;mask:none;flex-wrap:wrap}}
+/* ============ ASSINATURA (faixa destaque) ============ */
+.ann{position:relative;display:flex;flex-direction:column;gap:16px;padding:20px 20px 18px;margin:0 0 24px;border-radius:20px;overflow:hidden;isolation:isolate;
+ background:radial-gradient(60% 120% at 0 0,rgba(25,234,255,.10),transparent 60%),#01040a;border:1px solid rgba(25,234,255,.22);box-shadow:0 0 40px rgba(25,234,255,.06),0 14px 34px rgba(0,0,0,.4);transition:border-color .3s,box-shadow .3s}
+.ann::before{content:"";position:absolute;inset:0;z-index:-1;background-image:radial-gradient(rgba(25,234,255,.16) 1px,transparent 1.2px);background-size:18px 18px;-webkit-mask:linear-gradient(90deg,transparent,#000 45%);mask:linear-gradient(90deg,transparent,#000 45%)}
+.ann:hover{border-color:rgba(25,234,255,.5);box-shadow:0 0 50px rgba(25,234,255,.14),0 14px 34px rgba(0,0,0,.4)}
+.ann-txt{position:relative;display:grid;min-width:0}
+.ann-s{grid-area:1/1;opacity:0;transform:translateY(8px);transition:opacity .6s,transform .6s;pointer-events:none}
+.ann-s.on{opacity:1;transform:none}
+.ann-k{display:inline-flex;align-items:center;gap:9px;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#8a96ad}
+.ann-k::before{content:"";width:8px;height:8px;transform:rotate(45deg);background:#19eaff;box-shadow:0 0 10px #19eaff}
+.ann h3{font-family:var(--fd);font-weight:800;font-size:clamp(19px,5vw,25px);letter-spacing:-.02em;line-height:1.2;margin:8px 0 6px;color:#fff}
+.ann h3 b{font-weight:800;color:#19eaff;text-shadow:0 0 18px rgba(25,234,255,.5)}
+.ann p{font-size:13px;line-height:1.5;color:#b0bac5}
+.ann-dots{display:flex;gap:6px;margin-top:14px}
+.ann-dots i{width:20px;height:3px;border-radius:3px;background:rgba(255,255,255,.14);transition:background .4s}
+.ann-dots i.on{background:#19eaff;box-shadow:0 0 8px #19eaff}
+.ann-cta{align-self:stretch;display:inline-flex;align-items:center;justify-content:center;gap:10px;height:50px;padding:0 26px;border-radius:999px;background:linear-gradient(90deg,#19eaff,#1a8dff);color:#01040a;font-weight:800;font-size:14px;white-space:nowrap;box-shadow:0 0 24px rgba(25,234,255,.35);transition:transform .3s}
+.ann-cta svg{width:18px;transition:transform .3s}
+.ann:hover .ann-cta svg{transform:translateX(4px)}
+@media(min-width:760px){.ann{flex-direction:row;align-items:center;justify-content:space-between;padding:24px 28px 20px}.ann-cta{align-self:center;height:54px;padding:0 30px}}
+/* ============ PROFESSORES ============ */
+.sh{font-family:var(--fd);font-weight:800;font-size:clamp(22px,6vw,28px);letter-spacing:-.02em;line-height:1.15;text-align:center;margin-bottom:16px}
+.sh span{background:var(--gt);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:gsh 5s linear infinite}
+.pvp{position:relative;width:100vw;left:50%;transform:translateX(-50%);overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.ptrack{display:flex;gap:14px;width:max-content;padding:10px 0 16px;animation:slide 38s linear infinite}
+.ptrack:hover{animation-play-state:paused}
+@keyframes slide{to{transform:translate3d(calc(-50% - 7px),0,0)}}
+.prof{position:relative;flex:none;width:clamp(190px,17vw,250px);aspect-ratio:7/10;border-radius:20px;overflow:hidden;background:#061a45;border:1px solid rgba(19,226,255,.2);transition:transform .5s,border-color .5s}
+.prof:hover{transform:translateY(-6px);border-color:#13e2ff}
+.prof img{width:100%;height:100%;object-fit:cover;color:transparent}
+.pov{position:absolute;inset:auto 0 0;padding:40px 14px 14px;background:linear-gradient(transparent,rgba(2,6,16,.95))}
+.pov h4{font-family:var(--fd);font-weight:800;font-size:16px;letter-spacing:-.01em;line-height:1.15}
+.pov h4 span{background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent}
+.pov p{font-size:10.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.65);margin-top:5px}
+
+/* ============ MODAL DO CURSO ============ */
+.cm{position:fixed;inset:0;z-index:50;display:flex;align-items:flex-end;justify-content:center}
+.cm[hidden]{display:none}
+.cm-bg{position:absolute;inset:0;background:rgba(1,4,12,.7);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);animation:fade .3s}
+@keyframes fade{from{opacity:0}}
+.cm-box{position:relative;width:min(100%,560px);max-height:92dvh;overflow:auto;overscroll-behavior:contain;border-radius:24px 24px 0 0;background:linear-gradient(170deg,#082a5e,#04193f 45%,#020f2a);border:1px solid rgba(19,226,255,.25);box-shadow:0 -20px 60px rgba(0,0,0,.6);animation:up2 .45s cubic-bezier(.2,.8,.2,1)}
+@keyframes up2{from{transform:translateY(40px);opacity:0}}
+@media(min-width:700px){.cm{align-items:center}.cm-box{border-radius:24px;max-height:88vh}}
+.cm-x{position:absolute;top:12px;right:12px;z-index:3;width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:rgba(2,15,42,.55);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:#fff;font-size:20px;line-height:1;cursor:pointer}
+.cm-img{aspect-ratio:16/9;background:#04193f url(img/avatar.webp) center/26% no-repeat}
+.cm-img img{width:100%;height:100%;object-fit:cover}
+.cm-in{padding:18px 18px 22px}
+.cm-in h3{font-family:var(--fd);font-weight:800;font-size:clamp(19px,5vw,23px);letter-spacing:-.015em;line-height:1.2;margin:10px 0 14px}
+.cm-info{display:grid;gap:8px;list-style:none;margin-bottom:18px}
+.cm-info li{display:flex;align-items:center;gap:10px;padding:11px 13px;border-radius:12px;background:rgba(255,255,255,.04);border:1px solid rgba(19,226,255,.14);font-size:14px;font-weight:600;color:#e6eeff}
+.cm-info li b{font-size:18px;line-height:1}
+.cm-sub{font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);margin:4px 0 10px}
+.cm-inc{display:grid;grid-template-columns:1fr 1fr;gap:7px;list-style:none;margin-bottom:16px}
+.cm-inc li{display:flex;align-items:center;gap:8px;min-width:0;font-size:12.5px;font-weight:600;color:#cfdaf7}
+.cm-inc li::before{content:"";flex:0 0 17px;width:17px;height:17px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2313e2ff'/%3E%3Cstop offset='1' stop-color='%231a6dff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='10' cy='10' r='10' fill='url(%23g)'/%3E%3Cpath d='M5.6 10.3l2.9 2.9 5.9-6.2' fill='none' stroke='white' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat}
+.cm-gar{display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:12px;background:rgba(19,226,255,.06);border:1px dashed rgba(19,226,255,.35);font-size:13px;color:#cfe9ff;margin-bottom:16px}
+.cm-gar svg{width:22px;flex:none;color:#13e2ff}
+.cm-act{display:grid;gap:9px}
+.cm-buy{display:flex;align-items:center;justify-content:center;gap:8px;height:52px;border-radius:14px;background:var(--g);color:#fff;font-weight:800;font-size:15px;letter-spacing:.06em;text-transform:uppercase;box-shadow:0 10px 26px rgba(26,109,255,.45)}
+.cm-more{display:flex;align-items:center;justify-content:center;height:44px;border-radius:14px;border:1px solid rgba(255,255,255,.2);color:#dfe8ff;font-weight:700;font-size:13px}
+/* ============ PLATAFORMA (estilo TRT) ============ */
+.wide{position:relative;width:min(1120px,calc(100vw - 32px));left:50%;transform:translateX(-50%)}
+.plat{margin-top:56px}
+.plat-head{text-align:center;display:grid;justify-items:center;gap:10px;margin-bottom:26px}
+.label{font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:#13e2ff}
+.h2{font-family:var(--fd);font-weight:800;font-size:clamp(26px,5.6vw,42px);line-height:1.08;letter-spacing:-.025em;max-width:16ch}
+.h2 b{font-weight:800;background:var(--gt);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:gsh 5s linear infinite}
+.sub{color:#b7c6e2;font-size:15px;line-height:1.55;max-width:46ch}
+.pfeats{display:grid;grid-template-columns:1fr;gap:16px}
+@media(min-width:700px){.pfeats{grid-template-columns:1fr 1fr}}
+@media(min-width:1040px){.pfeats{grid-template-columns:repeat(3,1fr);gap:18px}}
+.pfeat{position:relative;overflow:hidden;border-radius:24px;background:linear-gradient(170deg,#081633,#030a1c);border:1px solid rgba(255,255,255,.08);display:flex;flex-direction:column;transition:transform .45s cubic-bezier(.2,.8,.2,1),border-color .45s,box-shadow .45s}
+.pfeat:hover{transform:translateY(-6px);border-color:#13e2ff59;box-shadow:0 30px 60px -30px #1a6dff99}
+.pfeat .media{position:relative;aspect-ratio:16/10;background:#06122b;overflow:hidden;border-bottom:1px solid rgba(255,255,255,.06)}
+.pfeat .media .ph{position:absolute;inset:0;display:grid;place-items:center;font-weight:700;font-size:18px;color:#36507f;padding:20px;text-align:center}
+.pfeat .media video,.pfeat .media img{position:relative;width:100%;height:100%;object-fit:cover;z-index:1}
+.pfeat .live{position:absolute;top:12px;left:12px;z-index:2;display:flex;align-items:center;gap:6px;font-size:11px;font-weight:700;letter-spacing:.08em;padding:5px 10px;border-radius:99px;background:#020f2ab3;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.14)}
+.pfeat .live::before{content:"";width:7px;height:7px;border-radius:50%;background:#ff3b56;animation:live 1.4s infinite}
+.pfeat .body{padding:20px 22px 24px}
+.pfeat .meta{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.ptg{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#13e2ff}
+.cnt{font-size:12px;color:#6f84ad;font-weight:600}
+.pfeat h3{font-family:var(--fd);font-size:21px;font-weight:800;letter-spacing:-.015em;line-height:1.15;margin-bottom:8px}
+.pfeat p{color:#b7c6e2;line-height:1.55;font-size:14.5px}
+.spot{--mx:50%;--my:50%}
+.spot::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .4s;background:radial-gradient(260px circle at var(--mx) var(--my),rgba(19,226,255,.14),transparent 60%);z-index:3}
+.spot:hover::before{opacity:1}
+
+/* ============ WHATSAPP FLUTUANTE ============ */
+.wafloat{position:fixed;right:18px;bottom:18px;z-index:40;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#4ee28a,#1fae55);box-shadow:0 10px 26px rgba(0,0,0,.4),0 0 0 0 rgba(37,211,102,.55);animation:wap 2.4s infinite;transition:transform .25s}
+.wafloat:hover{transform:scale(1.08)}
+.wafloat svg{width:30px}
+@keyframes wap{0%{box-shadow:0 10px 26px rgba(0,0,0,.4),0 0 0 0 rgba(37,211,102,.55)}70%{box-shadow:0 10px 26px rgba(0,0,0,.4),0 0 0 16px rgba(37,211,102,0)}100%{box-shadow:0 10px 26px rgba(0,0,0,.4),0 0 0 0 rgba(37,211,102,0)}}
+
+/* ============ NOTÍCIAS (estilo Instituto Souto) ============ */
+.blog{margin-top:60px}
+.sec-head{display:grid;gap:14px;margin-bottom:26px}
+@media(min-width:760px){.sec-head{grid-template-columns:1fr auto;align-items:end}}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
+.kicker::before{content:"";width:8px;height:8px;transform:rotate(45deg);background:linear-gradient(135deg,#bfe0ff,#4fa8ff 50%,#1f5fe0)}
+.livep{justify-self:start;display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;color:var(--mute);padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:#050b22;white-space:nowrap}
+.livep i{width:8px;height:8px;border-radius:50%;background:var(--mute)}
+.livep.on{color:var(--ink)}
+.livep.on i{background:#ff3b30;box-shadow:0 0 0 3px rgba(255,59,48,.2);animation:rec 1.4s steps(2) infinite}
+@keyframes rec{50%{opacity:.25}}
+.blog-grid{display:grid;grid-template-columns:1fr;gap:16px;align-items:stretch}
+@media(min-width:640px){.blog-grid{grid-template-columns:1fr 1fr}}
+@media(min-width:980px){.blog-grid{grid-template-columns:repeat(3,1fr)}}
+.post{background:#050b22;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:border-color .3s}
+.post:hover{border-color:#13e2ff}
+.post-link{display:flex;flex-direction:column;height:100%}
+.np-img{position:relative;aspect-ratio:16/10;overflow:hidden;flex:none;background:#0a1745}
+.np-img img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+.post:hover .np-img img{transform:scale(1.05)}
+.np-img::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(4,9,32,.9),rgba(4,9,32,0) 55%)}
+.np-cat{position:absolute;z-index:1;left:14px;top:14px;font-size:10px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;padding:5px 10px;border-radius:999px;background:var(--g);color:#fff}
+.np-live{position:absolute;z-index:1;right:14px;top:14px;display:inline-flex;align-items:center;gap:6px;font-size:10px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:5px 10px;border-radius:999px;background:rgba(4,9,32,.7);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);color:#fff}
+.np-live i{width:7px;height:7px;border-radius:50%;background:#ff3b30;animation:rec 1.4s steps(2) infinite}
+.pbody{flex:1;display:flex;flex-direction:column;gap:10px;padding:18px 20px 20px}
+.ptag{display:flex;gap:10px;align-items:center;font-size:12px;color:var(--mute)}
+.ptag b{font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:10px;background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent}
+.post .h4{font-size:17px;font-weight:800;line-height:1.3;letter-spacing:-.01em;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.post .more{margin-top:auto;color:var(--ink);font-weight:700;font-size:13px}
+.post.sk2{min-height:320px;background:linear-gradient(100deg,#061b45 30%,#0b2b66 50%,#061b45 70%);background-size:300% 100%;animation:sk 1.2s linear infinite}
+.allnews{display:table;margin:22px auto 0;padding:12px 22px;border-radius:99px;border:1px solid rgba(19,226,255,.4);font-size:13px;font-weight:800;letter-spacing:.04em}
+.allnews:hover{background:rgba(19,226,255,.12)}
+
+/* ============ DISCIPLINAS ============ */
+.cm-disc{list-style:none;display:grid;gap:6px;margin-bottom:16px;counter-reset:d}
+.cm-disc li{counter-increment:d;display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:12px;background:rgba(255,255,255,.04);border:1px solid rgba(19,226,255,.12);font-size:13.5px;font-weight:600;color:#e6eeff}
+.cm-disc li::before{content:counter(d,decimal-leading-zero);flex:none;font-size:11px;font-weight:800;color:#13e2ff;width:22px}
+.cm-disc li span{flex:1;min-width:0}
+.cm-disc li.go2{padding:0;border-color:rgba(19,226,255,.35);background:rgba(19,226,255,.06)}.cm-disc li.go2 a{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;padding:13px;color:#13e2ff;font-weight:700;font-size:13.5px}.cm-disc li.go2 svg{width:16px}
+.cm-disc li.ld{justify-content:center;color:var(--mute);font-weight:500}.cm-disc li.ld::before{display:none}
+.cm-disc li em{font-style:normal;font-size:11.5px;color:var(--mute);white-space:nowrap}
+.cm-price{display:grid;justify-items:center;gap:2px;padding:14px;border-radius:14px;background:rgba(19,226,255,.06);border:1px solid rgba(19,226,255,.25);margin-bottom:12px;text-align:center}
+.cm-price s{font-size:12.5px;color:var(--mute)}
+.cm-price strong{font-size:26px;font-weight:800;letter-spacing:-.02em}
+.cm-price strong small{font-size:12px;font-weight:600;color:var(--mute)}
+.cm-price span{font-size:13px;color:#bfe9ff}
+
+/* ============ RODAPÉ ============ */
+.foot{margin-top:44px;padding:24px 18px 20px;border-radius:20px;background:linear-gradient(90deg,#0a1e5c,#13287a);border:1px solid rgba(19,226,255,.18)}
+.fcol{display:grid;gap:12px}
+.ft{font-weight:800;font-size:15px}
+.fcol a{display:grid;gap:3px;font-size:13px;color:#fff}
+.fcol a small{font-size:11.5px;font-weight:800;color:#86ebeb}
+.fbot{display:flex;align-items:center;gap:12px;margin-top:20px;padding-top:16px;border-top:1px solid rgba(255,255,255,.14)}
+.fbot img{width:40px;height:40px;border-radius:50%;flex:none}
+.fbot p{font-size:11.5px;line-height:1.6;color:#b8c4e6}
+/* entrada */
+.rv{opacity:0;transform:translateY(18px);animation:in .8s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:var(--t,0s)}
+@keyframes in{to{opacity:1;transform:none}}
+
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<header class="hero" aria-label="O Esquadrão de Elite">
+  <a class="login" href="https://app.oesquadraodeelite.com.br/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Área do aluno</a>
+  <div class="stage">
+    <img class="base" src="img/hero-1920.webp" srcset="img/hero-1280.webp 1280w, img/hero-1920.webp 1920w" sizes="(max-width:899px) 190vw, 1500px" width="1920" height="1080" alt="" fetchpriority="high">
+    <div class="dust" aria-hidden="true" id="dust"></div>
+    <div class="pulse" aria-hidden="true"></div>
+    <img class="L fg" style="left:29.1667%;top:7.4074%;width:38.5417%" src="img/fg.webp" width="740" height="1000" alt="Prof. Thallius, do Esquadrão de Elite">
+    <img class="L bd b1" style="left:29.844%;top:45.556%;width:7.969%" src="img/b-live.webp" alt="Aulas ao vivo" width="306" height="150">
+    <img class="L bd b2" style="left:54.688%;top:39.167%;width:11.719%" src="img/b-alunos.webp" alt="Mais de 50.000 alunos" width="450" height="148">
+    <img class="L bd b3" style="left:52.917%;top:30.741%;width:4.479%" src="img/b-doc.webp" alt="" width="172" height="172">
+    <img class="L bd b4" style="left:41.406%;top:64.63%;width:4.062%" src="img/b-books.webp" alt="" width="156" height="156">
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="profile">
+    <h1 class="sr">O Esquadrão de Elite</h1>
+    <a class="idrow rv" style="--t:.25s" href="https://www.instagram.com/cursoesquadrao/" target="_blank" rel="noopener">
+      <span class="avatar"><img src="img/avatar.webp" width="192" height="192" alt="Logo O Esquadrão de Elite"></span>
+      <span class="handle">@cursoesquadrao <svg viewBox="0 0 24 24" aria-label="Perfil oficial"><path fill="#3d8bff" d="m12 1 2.6 2.2 3.4-.4 1 3.3 3 1.7-.9 3.3 1.5 3.1-2.6 2.2-.3 3.4-3.4.5L14.4 23 12 21l-2.4 2-1.9-2.8-3.4-.5-.3-3.4L1.4 14l1.5-3.1L2 7.6l3-1.7 1-3.3 3.4.4Z"/><path d="m7.5 12.2 3 3 6-6" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+    </a>
+    <p class="bio rv" style="--t:.4s">Preparação de elite para os concursos dos Tribunais com o <strong>Prof. Thallius</strong>. Escolha seu curso e entre para o Esquadrão.</p>
+    <div class="socials rv" style="--t:.45s">
+      <a href="https://www.instagram.com/cursoesquadrao/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="#e9efff" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="#e9efff" stroke="none"/></svg></a>
+      <a href="https://wa.me/5545999273274?text=Ol%C3%A1!%20Estou%20no%20site%20e%20gostaria%20de%20saber%20mais%20informa%C3%A7%C3%B5es%20sobre%20os%20cursos" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="#e9efff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.7-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3Z"/></svg></a>
+    </div>
+  </section>
+
+  <section class="cursos wide" aria-label="Cursos do Esquadrão" style="margin-top:34px">
+    <div class="chead"><h3>Escolha o <span>seu curso</span></h3><a href="https://oesquadraodeelite.com.br/cursos/" target="_blank" rel="noopener">Ver site →</a></div>
+    <a class="ann" href="https://assinaturas.oesquadraodeelite.com.br/?utm_source=ig&amp;utm_medium=social&amp;utm_content=link_in_bio" target="_blank" rel="noopener" data-utm aria-label="Conhecer a Assinatura Esquadrão">
+      <div class="ann-txt"><div class="ann-s on"><span class="ann-k">Assinatura Esquadrão</span><h3>Todos os cursos em uma só assinatura: <b>acesso por 1 ano.</b></h3><p>Plataforma completa com a metodologia do 1º lugar, para quem quer a aprovação.</p></div><div class="ann-s"><span class="ann-k">Plataforma completa</span><h3>Cronograma, questões e IA <b>no mesmo lugar.</b></h3><p>Flashcards inteligentes, lei seca interativa, mapas mentais e simulados inéditos.</p></div><div class="ann-s"><span class="ann-k">Garantia de 7 dias</span><h3>Comece hoje com <b>acesso imediato.</b></h3><p>Assine, entre na plataforma e já siga o seu cronograma de estudos.</p></div>
+        <div class="ann-dots"><i class="on"></i><i></i><i></i></div>
+      </div>
+      <span class="ann-cta">Conhecer a assinatura <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+    </a>
+    <form class="csearch" id="csearch" role="search"><input id="cq" type="search" placeholder="Qual curso você está procurando?" aria-label="Buscar curso" autocomplete="off"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></form>
+    <div class="tabs" role="tablist" id="tabs">
+      <button class="tab" role="tab" aria-selected="true" data-cat="">Todos</button>
+      <button class="tab" role="tab" aria-selected="false" data-cat="262">Tribunais do Trabalho</button>
+      <button class="tab" role="tab" aria-selected="false" data-cat="261">Tribunais Estaduais</button>
+      <button class="tab" role="tab" aria-selected="false" data-cat="263">Tribunais Federais</button>
+      <button class="tab" role="tab" aria-selected="false" data-cat="381">TRT MG</button>
+      <button class="tab" role="tab" aria-selected="false" data-cat="379">TRF 3</button>
+      <button class="tab" role="tab" aria-selected="false" data-cat="260">Área Administrativa</button>
+      <button class="tab" role="tab" aria-selected="false" data-cat="268">Ministério Público</button>
+      <button class="tab" role="tab" aria-selected="false" data-cat="267">Mapas Mentais</button>
+    </div>
+    <div class="cgrid" id="cgrid" aria-live="polite"></div>
+    <button class="cmore" id="cmore" hidden>Carregar mais cursos</button>
+  </section>
+
+  <h2 class="lbl">Corpo docente</h2>
+  <section class="profs" aria-label="Professores">
+    <h3 class="sh">Os melhores professores <span>estão aqui</span></h3>
+    <div class="pvp"><div class="ptrack"><div class="prof"><img src="https://lp.oesquadraodeelite.com.br/wp-content/uploads/2026/04/Group-2-1.webp" alt="Thallius Moraes" loading="lazy" decoding="async" width="280" height="400"><div class="pov"><h4>Thallius <span>Moraes</span></h4><p>Direito Administrativo</p></div></div><div class="prof"><img src="https://lp.oesquadraodeelite.com.br/wp-content/uploads/2026/04/Group-2-3.webp" alt="Fernanda Helene" loading="lazy" decoding="async" width="280" height="400"><div class="pov"><h4>Fernanda <span>Helene</span></h4><p>Direito Previdenciário</p></div></div><div class="prof"><img src="https://lp.oesquadraodeelite.com.br/wp-content/uploads/2026/04/Group-2-3.png" alt="Lilian Novakoski" loading="lazy" decoding="async" width="280" height="400"><div class="pov"><h4>Lilian <span>Novakoski</span></h4><p>Direitos Humanos</p></div></div><div class="prof"><img src="https://lp.oesquadraodeelite.com.br/wp-content/uploads/2026/04/Group-2-5.webp" alt="Paulo Helene" loading="lazy" decoding="async" width="280" height="400"><div class="pov"><h4>Paulo <span>Helene</span></h4><p>Penal e Processo</p></div></div><div class="prof"><img src="https://lp.oesquadraodeelite.com.br/wp-content/uploads/2026/04/Group-2-6.webp" alt="Ariadne Dziura" loading="lazy" decoding="async" width="280" height="400"><div class="pov"><h4>Ariadne <span>Dziura</span></h4><p>Direito do Trabalho</p></div></div><div class="prof"><img src="https://lp.oesquadraodeelite.com.br/wp-content/uploads/2026/04/bg-1-snap-1-1.webp" alt="Thais Mendonça" loading="lazy" decoding="async" width="280" height="400"><div class="pov"><h4>Thais <span>Mendonça</span></h4><p>Processo do Trabalho</p></div></div><div class="prof"><img src="https://lp.oesquadraodeelite.com.br/wp-content/uploads/2026/04/bg-1-snap-1-3.webp" alt="Aristócrates" loading="lazy" decoding="async" width="280" height="400"><div class="pov"><h4> <span>Aristócrates</span></h4><p>Redação</p></div></div><div class="prof"><img src="https://lp.oesquadraodeelite.com.br/wp-content/uploads/2026/04/bg-1-snap-1-4.webp" alt="Thiago Araújo" loading="lazy" decoding="async" width="280" height="400"><div class="pov"><h4>Thiago <span>Araújo</span></h4><p>História e Geografia</p></div></div><div class="prof" aria-hidden="true"><img src="https://lp.oesquadraodeelite.com.br/wp-content/uploads/2026/04/Group-2-1.webp" alt="" loading="lazy" decoding="async" width="280" height="400"><div class="pov"><h4>Thallius <span>Moraes</span></h4><p>Direito Administrativo</p></div></div><div class="prof" aria-hidden="true"><img src="https://lp.oesquadraodeelite.com.br/wp-content/uploads/2026/04/Group-2-3.webp" alt="" loading="lazy" decoding="async" width="280" height="400"><div class="pov"><h4>Fernanda <span>Helene</span></h4><p>Direito Previdenciário</p></div></div><div class="prof" aria-hidden="true"><img src="https://lp.oesquadraodeelite.com.br/wp-content/uploads/2026/04/Group-2-3.png" alt="" loading="lazy" decoding="async" width="280" height="400"><div class="pov"><h4>Lilian <span>Novakoski</span></h4><p>Direitos Humanos</p></div></div><div class="prof" aria-hidden="true"><img src="https://lp.oesquadraodeelite.com.br/wp-content/uploads/2026/04/Group-2-5.webp" alt="" loading="lazy" decoding="async" width="280" height="400"><div class="pov"><h4>Paulo <span>Helene</span></h4><p>Penal e Processo</p></div></div><div class="prof" aria-hidden="true"><img src="https://lp.oesquadraodeelite.com.br/wp-content/uploads/2026/04/Group-2-6.webp" alt="" loading="lazy" decoding="async" width="280" height="400"><div class="pov"><h4>Ariadne <span>Dziura</span></h4><p>Direito do Trabalho</p></div></div><div class="prof" aria-hidden="true"><img src="https://lp.oesquadraodeelite.com.br/wp-content/uploads/2026/04/bg-1-snap-1-1.webp" alt="" loading="lazy" decoding="async" width="280" height="400"><div class="pov"><h4>Thais <span>Mendonça</span></h4><p>Processo do Trabalho</p></div></div><div class="prof" aria-hidden="true"><img src="https://lp.oesquadraodeelite.com.br/wp-content/uploads/2026/04/bg-1-snap-1-3.webp" alt="" loading="lazy" decoding="async" width="280" height="400"><div class="pov"><h4> <span>Aristócrates</span></h4><p>Redação</p></div></div><div class="prof" aria-hidden="true"><img src="https://lp.oesquadraodeelite.com.br/wp-content/uploads/2026/04/bg-1-snap-1-4.webp" alt="" loading="lazy" decoding="async" width="280" height="400"><div class="pov"><h4>Thiago <span>Araújo</span></h4><p>História e Geografia</p></div></div></div></div>
+  </section>
+
+  <section class="plat wide" aria-label="Plataforma por dentro">
+    <div class="plat-head">
+      <p class="label">// tudo em um só lugar</p>
+      <h2 class="h2">Uma plataforma completa <b>para o seu curso</b></h2>
+      <p class="sub">Tudo o que você precisa para estudar de forma inteligente, organizada e direcionada.</p>
+    </div>
+    <div class="pfeats">
+      <article class="pfeat spot"><div class="media"><span class="live">DEMONSTRAÇÃO</span><span class="ph">Sistema de Questões</span><video muted loop playsinline preload="none" data-src="https://lp.oesquadraodeelite.com.br/wp-content/uploads/2026/04/questoes-demo-LLNHjTyS.mp4"></video></div><div class="body"><div class="meta"><span class="ptg">Questões</span><span class="cnt">01 / 08</span></div><h3>Sistema de Questões</h3><p>Resolva milhares de questões, acompanhe estatísticas em tempo real e descubra o que precisa de mais atenção.</p></div></article>
+      <article class="pfeat spot"><div class="media"><span class="live">DEMONSTRAÇÃO</span><span class="ph">Flashcards Inteligentes</span><video muted loop playsinline preload="none" data-src="https://lp.oesquadraodeelite.com.br/wp-content/uploads/2026/04/flashcards-demo-CXweIMIo.mp4"></video></div><div class="body"><div class="meta"><span class="ptg">Revisão</span><span class="cnt">02 / 08</span></div><h3>Flashcards Inteligentes</h3><p>Revise os principais conceitos de forma rápida, prática e estratégica, aumentando a retenção do conteúdo.</p></div></article>
+      <article class="pfeat spot"><div class="media"><span class="live">DEMONSTRAÇÃO</span><span class="ph">Cronograma Interativo</span><video muted loop playsinline preload="none" data-src="https://lp.oesquadraodeelite.com.br/wp-content/uploads/2026/04/cronograma-demo-8-X6FeXm.mp4"></video></div><div class="body"><div class="meta"><span class="ptg">Planejamento</span><span class="cnt">03 / 08</span></div><h3>Cronograma Interativo</h3><p>Orientação clara sobre o que estudar todos os dias, de acordo com sua rotina e nível de preparação.</p></div></article>
+      <article class="pfeat spot"><div class="media"><span class="live">DEMONSTRAÇÃO</span><span class="ph">IA de suporte</span><video muted loop playsinline preload="none" data-src="https://lp.oesquadraodeelite.com.br/wp-content/uploads/2026/05/ia-demo-g8agF5fx-1.mp4"></video></div><div class="body"><div class="meta"><span class="ptg">Inteligência artificial</span><span class="cnt">04 / 08</span></div><h3>IA de suporte</h3><p>Transcrição das aulas, organização automática, tópicos essenciais e índice interativo.</p></div></article>
+      <article class="pfeat spot"><div class="media"><span class="live">DEMONSTRAÇÃO</span><span class="ph">Lei Seca Interativa</span><video muted loop playsinline preload="none" data-src="https://lp.oesquadraodeelite.com.br/wp-content/uploads/2026/04/lei-seca-demo-GiHvYoK3.mp4"></video></div><div class="body"><div class="meta"><span class="ptg">Legislação</span><span class="cnt">05 / 08</span></div><h3>Lei Seca Interativa</h3><p>Estude a legislação de forma organizada, com marcações, anotações e busca inteligente.</p></div></article>
+      <article class="pfeat spot"><div class="media"><span class="live">DEMONSTRAÇÃO</span><span class="ph">Simulados</span><video muted loop playsinline preload="none" data-src="https://lp.oesquadraodeelite.com.br/wp-content/uploads/2026/04/simulados-demo-EoaYztnx.mp4"></video></div><div class="body"><div class="meta"><span class="ptg">Treino de prova</span><span class="cnt">06 / 08</span></div><h3>Simulados</h3><p>Simulados direcionados com correção automática, ranking, desempenho por disciplina e análise de erros.</p></div></article>
+      <article class="pfeat spot"><div class="media"><span class="ph">Central de Comando</span><img src="https://lp.oesquadraodeelite.com.br/wp-content/uploads/2026/05/feature-central-BO1JGh4J.png" alt="Central de Comando" loading="lazy" decoding="async" onerror="this.remove()"></div><div class="body"><div class="meta"><span class="ptg">Desempenho</span><span class="cnt">07 / 08</span></div><h3>Central de Comando</h3><p>Acompanhe seu progresso, metas, dias de estudo e evolução em um painel visual completo.</p></div></article>
+      <article class="pfeat spot"><div class="media"><span class="ph">Central de Redações</span><img src="https://lp.oesquadraodeelite.com.br/wp-content/uploads/2026/05/feature-redacao-Cy-jwecT.png" alt="Central de Redações" loading="lazy" decoding="async" onerror="this.remove()"></div><div class="body"><div class="meta"><span class="ptg">Redação</span><span class="cnt">08 / 08</span></div><h3>Central de Redações</h3><p>4 correções feitas pela nossa equipe de professores especializados.</p></div></article>
+    </div>
+  </section>
+
+
+
+  <section class="blog wide" aria-label="Notícias">
+    <div class="sec-head">
+      <div style="display:grid;gap:12px"><span class="kicker">Notícias</span><h2 class="h2" style="max-width:none">Concursos <b>em tempo real.</b></h2><p class="sub">Últimas notícias sobre concursos de Tribunais, direto do blog do Esquadrão de Elite.</p></div>
+      <span class="livep" id="newsStatus"><i aria-hidden="true"></i><span>Carregando notícias</span></span>
+    </div>
+    <div class="blog-grid" id="newsGrid"></div>
+    <a class="allnews" href="https://oesquadraodeelite.com.br/noticias/" target="_blank" rel="noopener">Ver todas as notícias →</a>
+  </section>
+
+  <footer class="foot">
+    <div class="fcol">
+      <p class="ft">Fale conosco</p>
+      <a href="mailto:contato@oesquadraodeelite.com.br"><small>E-mail</small>contato@oesquadraodeelite.com.br</a>
+      <a href="https://wa.me/5545999273274?text=Ol%C3%A1!%20Estou%20no%20site%20e%20gostaria%20de%20saber%20mais%20informa%C3%A7%C3%B5es%20sobre%20os%20cursos" target="_blank" rel="noopener"><small>Whatsapp</small>(45) 99927-3274</a>
+    </div>
+    <div class="fbot">
+      <img src="img/avatar.webp" width="40" height="40" alt="" loading="lazy">
+      <p>Esquadrão de Elite - Todos os Direitos Reservados<br>CNPJ: 53.011.520/0001-66</p>
+    </div>
+  </footer>
+</main>
+
+<a class="wafloat" href="https://wa.me/5545999273274?text=Ol%C3%A1!%20Estou%20no%20site%20e%20gostaria%20de%20saber%20mais%20informa%C3%A7%C3%B5es%20sobre%20os%20cursos" target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.7-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3Z"/></svg></a>
+
+<div class="cm" id="cm" hidden>
+  <div class="cm-bg" data-close></div>
+  <div class="cm-box" role="dialog" aria-modal="true" aria-labelledby="cmT">
+    <button class="cm-x" data-close aria-label="Fechar">×</button>
+    <div class="cm-img" id="cmImg"></div>
+    <div class="cm-in">
+      <span class="tag" id="cmTag"><i></i>Curso</span>
+      <h3 id="cmT"></h3>
+      <ul class="cm-info" id="cmInfo"></ul>
+      <p class="cm-sub">Este curso inclui</p>
+      <ul class="cm-inc"><li>Videoaulas</li><li>PDFs</li><li>Cronograma Interativo</li><li>Sistema de Questões</li><li>Simulado</li><li>IA integrada</li><li>Sistema de Revisões</li><li>Lei Seca</li><li>Modo Turbo</li><li>Acesso de 1 ano</li></ul>
+      <div id="cmDisc" hidden><p class="cm-sub">Disciplinas do curso</p><ul class="cm-disc" id="cmDiscL"></ul></div>
+      <div class="cm-gar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5Z"/><path d="m8.5 12 2.5 2.5 4.5-5" stroke-linecap="round"/></svg>Garantia de devolução do dinheiro em 7 dias</div>
+      <div class="cm-act"><a class="cm-buy" id="cmBuy" target="_blank" rel="noopener">Comprar agora</a></div>
+    </div>
+  </div>
+</div>
+
+<script>
+(()=>{
+
+
+/* UTM -> links de venda */
+const q=new URLSearchParams(location.search),keep=new URLSearchParams();
+for(const[k,v]of q)if(/^utm_|^sck$|^src$/.test(k))keep.set(k,v);
+if([...keep].length)document.querySelectorAll('a[data-utm]').forEach(a=>{const u=new URL(a.href);keep.forEach((v,k)=>u.searchParams.set(k,v));a.href=u});
+
+/* partículas subindo */
+const dust=document.getElementById('dust');let h='';
+for(let i=0;i<18;i++)h+=`<i style="left:${(Math.random()*100).toFixed(1)}%;--d:${(7+Math.random()*7).toFixed(1)}s;--dl:${(-Math.random()*12).toFixed(1)}s;width:${(2+Math.random()*2.5).toFixed(1)}px;height:auto;aspect-ratio:1"></i>`;
+dust.innerHTML=h;
+
+/* vídeos: fundo da hero + recursos (carregam só depois da página) */
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const save=navigator.connection&&navigator.connection.saveData;
+if(reduce||save)return;
+function load(v){if(!v.src){v.src=v.dataset.src;v.addEventListener('playing',()=>v.classList.add('on'),{once:true})}v.play().catch(()=>{})}
+const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;e.isIntersecting?load(v):v.pause()}),{rootMargin:'120px'});
+const go=()=>document.querySelectorAll('video[data-src]').forEach(v=>io.observe(v));
+document.readyState==='complete'?setTimeout(go,500):addEventListener('load',()=>setTimeout(go,500));
+})();
+
+/* cursos: abas + busca, direto do site oficial (WP REST) */
+(()=>{
+const API='https://oesquadraodeelite.com.br/wp-json/wp/v2/courses',grid=document.getElementById('cgrid'),more=document.getElementById('cmore'),tabs=document.getElementById('tabs'),q=document.getElementById('cq');
+let cat='',page=1,total=1,term='',ctrl,started=false;
+
+const CATS={259:'Tribunais',260:'Área Administrativa',261:'Tribunais Estaduais',262:'Tribunais do Trabalho',263:'Tribunais Federais',267:'Mapas Mentais',268:'Ministério Público',379:'TRF 3',381:'TRT MG'};
+const cm=document.getElementById('cm');let lastFocus;
+function sck(u){try{const K=['utm_source','utm_medium','utm_campaign','utm_content','utm_term'],p=new URLSearchParams(location.search);let s={};K.forEach(k=>{if(p.get(k))s[k]=p.get(k)});if(Object.keys(s).length)sessionStorage.setItem('ee_utms',JSON.stringify(s));else s=JSON.parse(sessionStorage.getItem('ee_utms')||'{}');const parts=K.map(k=>s[k]||'');while(parts.length&&!parts[parts.length-1])parts.pop();K.forEach(k=>{if(s[k])u.searchParams.set(k,s[k])});if(parts.length)u.searchParams.set('sck',parts.join('|'))}catch(e){}return u.toString()}
+function openC(c,img,t){
+  lastFocus=document.activeElement;
+  document.getElementById('cmImg').innerHTML=img?`<img src="${img}" alt="">`:'';
+  document.getElementById('cmT').textContent=t;
+  const cat=(c.course_category||[]).map(id=>CATS[id]).find(Boolean)||'Curso';
+  document.getElementById('cmTag').innerHTML='<i></i>'+cat;
+  const box=document.createElement('div');box.innerHTML=(c.content&&c.content.rendered)||'';
+  const ul=document.getElementById('cmInfo');ul.innerHTML='';
+  box.querySelectorAll('p,li').forEach(el=>{const tx=el.textContent.replace(/\s+/g,' ').trim();if(!tx)return;const em=el.querySelector('img.emoji');const li=document.createElement('li');if(em){const b=document.createElement('b');b.textContent=em.alt;li.appendChild(b)}li.appendChild(document.createTextNode(tx));ul.appendChild(li)});
+  if(!ul.children.length)ul.innerHTML='<li><b>🎯</b>Preparação completa para o concurso</li>';
+  document.getElementById('cmBuy').href=sck(new URL('https://oesquadraodeelite.com.br/course-redirect?id='+c.id));
+  {const dw=document.getElementById('cmDisc'),dl=document.getElementById('cmDiscL');dw.hidden=false;
+   dl.innerHTML='<li class="ld go2"><a target="_blank" rel="noopener">Ver matérias e aulas no site <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>';
+   dl.querySelector('a').href=c.link}
+  cm.hidden=false;document.body.style.overflow='hidden';cm.querySelector('.cm-box').scrollTop=0;cm.querySelector('.cm-x').focus()}
+
+function closeC(){cm.hidden=true;document.body.style.overflow='';lastFocus&&lastFocus.focus()}
+cm.addEventListener('click',e=>{if(e.target.closest('[data-close]'))closeC()});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!cm.hidden)closeC()});
+const esc=s=>{const d=document.createElement('textarea');d.innerHTML=s;return d.value};
+const sk=n=>{let s='';for(let i=0;i<n;i++)s+='<div class="sk"></div>';return s};
+function card(c){
+  const img=(c.yoast_head_json&&c.yoast_head_json.og_image&&c.yoast_head_json.og_image[0]&&c.yoast_head_json.og_image[0].url)||'';
+  const t=esc(c.title&&c.title.rendered||'');
+  const a=document.createElement('a');a.className='course';a.href=c.link;a.addEventListener('click',e=>{e.preventDefault();openC(c,img,t)});
+  a.innerHTML=`<div class="cimg">${img?`<img src="${img}" alt="" loading="lazy" decoding="async" width="320" height="180">`:''}</div><div class="cbody"><h4></h4><span class="cbtn">Ver curso</span></div>`;
+  a.querySelector('h4').textContent=t;return a}
+async function load(reset){
+  if(ctrl)ctrl.abort();ctrl=new AbortController();
+  if(reset){page=1;grid.innerHTML=sk(6)}else more.textContent='Carregando...';
+  const u=new URL(API);u.searchParams.set('per_page','12');u.searchParams.set('page',page);u.searchParams.set('_fields','id,title,link,content,course_category,yoast_head_json');
+  if(cat)u.searchParams.set('course_category',cat);if(term)u.searchParams.set('search',term);
+  try{
+    const r=await fetch(u,{signal:ctrl.signal});if(!r.ok)throw 0;
+    total=+r.headers.get('X-WP-TotalPages')||1;const data=await r.json();
+    if(reset)grid.innerHTML='';
+    if(!data.length&&reset)grid.innerHTML='<p class="cempty">Nenhum curso encontrado.</p>';
+    data.forEach(c=>grid.appendChild(card(c)));
+    more.hidden=page>=total;more.textContent='Carregar mais cursos';
+  }catch(e){if(e.name==='AbortError')return;grid.innerHTML='<p class="cempty">Não foi possível carregar agora. <a style="color:#13e2ff;font-weight:700" href="https://oesquadraodeelite.com.br/cursos/" target="_blank" rel="noopener">Ver cursos no site →</a></p>';more.hidden=true}}
+tabs.addEventListener('click',e=>{const b=e.target.closest('.tab');if(!b)return;tabs.querySelectorAll('.tab').forEach(t=>t.setAttribute('aria-selected',t===b));cat=b.dataset.cat;load(true)});
+more.addEventListener('click',()=>{page++;load(false)});
+let tm;q.addEventListener('input',()=>{clearTimeout(tm);tm=setTimeout(()=>{term=q.value.trim();load(true)},450)});
+document.getElementById('csearch').addEventListener('submit',e=>{e.preventDefault();term=q.value.trim();load(true)});
+new IntersectionObserver((es,o)=>{if(es[0].isIntersecting&&!started){started=true;load(true);o.disconnect()}},{rootMargin:'400px'}).observe(grid);
+})();
+
+/* notícias do site oficial (estilo Instituto Souto) */
+(()=>{const grid=document.getElementById('newsGrid'),st=document.getElementById('newsStatus');if(!grid)return;let done=false;
+const when=d=>{const t=new Date(d);if(isNaN(t))return '';const m=Math.round((Date.now()-t)/60000);if(m<60)return 'há '+Math.max(m,1)+' min';if(m<1440)return 'há '+Math.round(m/60)+' h';return t.toLocaleDateString('pt-BR',{day:'2-digit',month:'short'}).replace('.','')};
+const dec=s=>{const t=document.createElement('textarea');t.innerHTML=s;return t.value};
+async function load(){grid.innerHTML='<div class="post sk2"></div><div class="post sk2"></div><div class="post sk2"></div>';
+ try{const r=await fetch('https://oesquadraodeelite.com.br/wp-json/wp/v2/posts?per_page=6&_fields=id,date,link,title,yoast_head_json');if(!r.ok)throw 0;const ps=await r.json();if(!ps.length)throw 0;grid.innerHTML='';
+  ps.forEach((p,k)=>{const y=p.yoast_head_json||{},img=(y.og_image&&y.og_image[0]&&y.og_image[0].url)||'';const a=document.createElement('article');a.className='post';
+   a.innerHTML=`<a class="post-link" href="${p.link}" target="_blank" rel="noopener"><div class="np-img">${img?`<img src="${img}" alt="" loading="lazy" decoding="async">`:''}<span class="np-cat">Concursos</span>${k===0?'<span class="np-live"><i></i>Mais recente</span>':''}</div><div class="pbody"><div class="ptag"><b>Esquadrão de Elite</b><span>${when(p.date)}</span></div><h3 class="h4"></h3><span class="more">Ler matéria →</span></div></a>`;
+   a.querySelector('.h4').textContent=dec(p.title.rendered);grid.appendChild(a)});
+  st.classList.add('on');st.querySelector('span').textContent='Ao vivo · atualizado '+new Date().toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'});
+ }catch(e){grid.innerHTML='<p class="cempty">Confira as notícias no <a style="color:#13e2ff;font-weight:700" href="https://oesquadraodeelite.com.br/noticias/" target="_blank" rel="noopener">blog do Esquadrão →</a></p>';st.querySelector('span').textContent='Blog do Esquadrão'}}
+new IntersectionObserver((es,o)=>{if(es[0].isIntersecting&&!done){done=true;load();o.disconnect()}},{rootMargin:'400px'}).observe(grid);
+document.querySelectorAll('.spot').forEach(el=>el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect();el.style.setProperty('--mx',(e.clientX-r.left)+'px');el.style.setProperty('--my',(e.clientY-r.top)+'px')}));
+})();
+
+/* faixa da assinatura: troca a mensagem a cada 4,5s */
+(()=>{const a=document.querySelector('.ann');if(!a)return;const s=[...a.querySelectorAll('.ann-s')],d=[...a.querySelectorAll('.ann-dots i')];let i=0;
+if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+setInterval(()=>{s[i].classList.remove('on');d[i].classList.remove('on');i=(i+1)%s.length;s[i].classList.add('on');d[i].classList.add('on')},4500)})();
+</script>
+</body>
+</html>
