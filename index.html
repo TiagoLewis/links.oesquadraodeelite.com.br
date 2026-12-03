@@ -310,7 +310,7 @@ img,svg,canvas{display:block}
 /* entrada */
 .rv{opacity:0;transform:translateY(14px);animation:in .5s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--t,0s)*.4)}
 /* animações decorativas só começam após a primeira interação (ou alguns segundos) */
-html:not(.go) *:not(.rv),html:not(.go) *::before,html:not(.go) *::after{animation-play-state:paused!important}
+html:not(.anim-on) *:not(.rv),html:not(.anim-on) *::before,html:not(.anim-on) *::after{animation-play-state:paused!important}
 @keyframes in{to{opacity:1;transform:none}}
 
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
@@ -439,7 +439,7 @@ html:not(.go) *:not(.rv),html:not(.go) *::before,html:not(.go) *::after{animatio
 </div>
 
 <script>
-(()=>{const d=document.documentElement;let done=false;const go=()=>{if(done)return;done=true;d.classList.add('go');dispatchEvent(new Event('anim:go'))};
+(()=>{const d=document.documentElement;let done=false;const go=()=>{if(done)return;done=true;d.classList.add('anim-on');dispatchEvent(new Event('anim:go'))};
 ['pointerdown','touchstart','scroll','mousemove','keydown','wheel'].forEach(e=>addEventListener(e,go,{once:true,passive:true}));
 addEventListener('load',()=>setTimeout(go,6000));})();
 </script>
@@ -542,7 +542,7 @@ document.querySelectorAll('.spot').forEach(el=>el.addEventListener('pointermove'
 (()=>{const a=document.querySelector('.ann');if(!a)return;const s=[...a.querySelectorAll('.ann-s')],d=[...a.querySelectorAll('.ann-dots i')];let i=0;
 if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
 const tick=()=>{s[i].classList.remove('on');d[i].classList.remove('on');i=(i+1)%s.length;s[i].classList.add('on');d[i].classList.add('on')};
-const st=()=>setInterval(tick,4500);document.documentElement.classList.contains('go')?st():addEventListener('anim:go',st,{once:true})})();
+const st=()=>setInterval(tick,4500);document.documentElement.classList.contains('anim-on')?st():addEventListener('anim:go',st,{once:true})})();
 </script>
 </body>
 </html>
