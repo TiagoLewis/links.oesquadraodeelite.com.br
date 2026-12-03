@@ -10,9 +10,12 @@
 <meta property="og:description" content="Cursos completos e intensivos para os TRTs com o Prof. Thallius.">
 <meta property="og:image" content="img/hero-1280.webp">
 <link rel="icon" href="img/favicon.png">
-<link rel="preload" href="img/hero-1920.webp" as="image" type="image/webp" imagesrcset="img/hero-1280.webp 1280w, img/hero-1920.webp 1920w" imagesizes="(max-width:899px) 190vw, 1500px" fetchpriority="high">
-<link rel="preload" href="fonts/archivo-600.woff" as="font" type="font/woff" crossorigin>
-<link rel="preconnect" href="https://lp.oesquadraodeelite.com.br">
+<link rel="preload" as="image" type="image/avif" imagesrcset="img/hero-1280.avif 1280w, img/hero-1920.avif 1920w" imagesizes="(max-width:899px) 190vw, 1500px" fetchpriority="high">
+<link rel="preload" as="image" type="image/avif" href="img/fg.avif" fetchpriority="high">
+<link rel="preload" href="fonts/archivo-800.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="fonts/archivo-400.woff" as="font" type="font/woff" crossorigin>
+<link rel="preconnect" href="https://oesquadraodeelite.com.br" crossorigin>
+<link rel="dns-prefetch" href="https://lp.oesquadraodeelite.com.br">
 <style>
 @font-face{font-family:Archivo;font-weight:400;src:url(fonts/archivo-400.woff) format("woff");font-display:swap}
 @font-face{font-family:Archivo;font-weight:600;src:url(fonts/archivo-600.woff) format("woff");font-display:swap}
@@ -31,6 +34,7 @@ img,svg,canvas{display:block}
 .stage{position:absolute;left:50%;top:-2%;width:var(--sw);aspect-ratio:16/9;translate:-50% 0;-webkit-mask:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}
 @media(max-width:899px){.stage{-webkit-mask:none;mask:none;top:-3%}}
 .stage>*{position:absolute}
+.stage>.pc{display:contents}.stage>.pc>img{position:absolute}
 .base{inset:0;width:100%;height:100%}
 .L{display:block;height:auto}
 .fg{z-index:3}
@@ -119,8 +123,8 @@ img,svg,canvas{display:block}
 /* ============ CURSOS (abas) ============ */
 .cursos{--cy:#13e2ff;--bl:#1a6dff;--grad:linear-gradient(90deg,#00c8f0,#1a6dff);margin-top:6px}
 .chead{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:14px}
-.chead h3{font-family:var(--fd);font-weight:800;font-size:clamp(22px,5.8vw,27px);letter-spacing:-.02em;line-height:1.1}
-.chead h3 span{background:linear-gradient(90deg,#13e2ff,#4f9bff,#9fe9ff,#13e2ff);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:gsh 5s linear infinite}
+.chead h2{font-family:var(--fd);font-weight:800;font-size:clamp(22px,5.8vw,27px);letter-spacing:-.02em;line-height:1.1}
+.chead h2 span{background:linear-gradient(90deg,#13e2ff,#4f9bff,#9fe9ff,#13e2ff);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:gsh 5s linear infinite}
 @keyframes gsh{to{background-position:300% 0}}
 .chead a{font-size:12px;font-weight:800;color:var(--cy);letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
 .csearch{position:relative;margin-bottom:18px}
@@ -139,7 +143,7 @@ img,svg,canvas{display:block}
 .cimg{aspect-ratio:16/9;background:#04193f url(img/avatar.webp) center/38% no-repeat;overflow:hidden}
 .cimg img{width:100%;height:100%;object-fit:cover}
 .cbody{display:flex;flex-direction:column;gap:8px;padding:10px 11px 12px;flex:1}
-.cbody h4{font-size:12.5px;font-weight:800;line-height:1.3;color:#eef3ff;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.cbody h3{font-size:12.5px;font-weight:800;line-height:1.3;color:#eef3ff;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .cbtn{margin-top:auto;display:flex;align-items:center;justify-content:center;gap:6px;height:34px;border-radius:10px;background:var(--grad);color:#fff;font-size:11.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
 .sk{border-radius:16px;background:linear-gradient(100deg,#061b45 30%,#0b2b66 50%,#061b45 70%);background-size:300% 100%;animation:sk 1.2s linear infinite;aspect-ratio:3/4}
 @keyframes sk{to{background-position:-150% 0}}
@@ -152,7 +156,7 @@ img,svg,canvas{display:block}
 .tab{display:flex;align-items:center;justify-content:center;text-align:center;min-height:36px;padding:6px 10px;border-radius:10px;font-size:10.5px;line-height:1.15;white-space:normal;background:linear-gradient(160deg,rgba(13,29,92,.7),rgba(6,16,52,.8));border-color:rgba(19,226,255,.16)}
 .tab[aria-selected=true]{box-shadow:0 6px 16px rgba(26,109,255,.35)}
 }
-@media(min-width:1000px){.cgrid{grid-template-columns:repeat(4,1fr);gap:18px}.cbody{padding:16px 16px 18px;gap:12px}.cbody h4{font-size:15.5px}.cbtn{height:42px;font-size:12.5px;border-radius:12px}.course{border-radius:20px}.chead h3{font-size:32px}.csearch input{height:54px;font-size:15px}.tab{font-size:13.5px;padding:10px 16px}.tabs{margin:0 0 18px;padding:8px 0 14px;-webkit-mask:none;mask:none;flex-wrap:wrap}}
+@media(min-width:1000px){.cgrid{grid-template-columns:repeat(4,1fr);gap:18px}.cbody{padding:16px 16px 18px;gap:12px}.cbody h3{font-size:15.5px}.cbtn{height:42px;font-size:12.5px;border-radius:12px}.course{border-radius:20px}.chead h2{font-size:32px}.csearch input{height:54px;font-size:15px}.tab{font-size:13.5px;padding:10px 16px}.tabs{margin:0 0 18px;padding:8px 0 14px;-webkit-mask:none;mask:none;flex-wrap:wrap}}
 /* ============ ASSINATURA (faixa destaque) ============ */
 .ann{position:relative;display:flex;flex-direction:column;gap:16px;padding:20px 20px 18px;margin:0 0 24px;border-radius:20px;overflow:hidden;isolation:isolate;
  background:radial-gradient(60% 120% at 0 0,rgba(25,234,255,.10),transparent 60%),#01040a;border:1px solid rgba(25,234,255,.22);box-shadow:0 0 40px rgba(25,234,255,.06),0 14px 34px rgba(0,0,0,.4);transition:border-color .3s,box-shadow .3s}
@@ -315,14 +319,14 @@ img,svg,canvas{display:block}
 <header class="hero" aria-label="O Esquadrão de Elite">
   <a class="login" href="https://app.oesquadraodeelite.com.br/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Área do aluno</a>
   <div class="stage">
-    <img class="base" src="img/hero-1920.webp" srcset="img/hero-1280.webp 1280w, img/hero-1920.webp 1920w" sizes="(max-width:899px) 190vw, 1500px" width="1920" height="1080" alt="" fetchpriority="high">
+    <picture class="pc"><source type="image/avif" srcset="img/hero-1280.avif 1280w, img/hero-1920.avif 1920w" sizes="(max-width:899px) 190vw, 1500px"><img class="base" src="img/hero-1920.webp" srcset="img/hero-1280.webp 1280w, img/hero-1920.webp 1920w" sizes="(max-width:899px) 190vw, 1500px" width="1920" height="1080" alt="" fetchpriority="high"></picture>
     <div class="dust" aria-hidden="true" id="dust"></div>
     <div class="pulse" aria-hidden="true"></div>
-    <img class="L fg" style="left:29.1667%;top:7.4074%;width:38.5417%" src="img/fg.webp" width="740" height="1000" alt="Prof. Thallius, do Esquadrão de Elite">
-    <img class="L bd b1" style="left:29.844%;top:45.556%;width:7.969%" src="img/b-live.webp" alt="Aulas ao vivo" width="306" height="150">
-    <img class="L bd b2" style="left:54.688%;top:39.167%;width:11.719%" src="img/b-alunos.webp" alt="Mais de 50.000 alunos" width="450" height="148">
-    <img class="L bd b3" style="left:52.917%;top:30.741%;width:4.479%" src="img/b-doc.webp" alt="" width="172" height="172">
-    <img class="L bd b4" style="left:41.406%;top:64.63%;width:4.062%" src="img/b-books.webp" alt="" width="156" height="156">
+    <picture class="pc"><source type="image/avif" srcset="img/fg.avif"><img class="L fg" style="left:29.1667%;top:7.4074%;width:38.5417%" src="img/fg.webp" fetchpriority="high" decoding="async" width="740" height="1000" alt="Prof. Thallius, do Esquadrão de Elite"></picture>
+    <picture class="pc"><source type="image/avif" srcset="img/b-live.avif"><img class="L bd b1" style="left:29.844%;top:45.556%;width:7.969%" src="img/b-live.webp" alt="Aulas ao vivo" width="306" height="150"></picture>
+    <picture class="pc"><source type="image/avif" srcset="img/b-alunos.avif"><img class="L bd b2" style="left:54.688%;top:39.167%;width:11.719%" src="img/b-alunos.webp" alt="Mais de 50.000 alunos" width="450" height="148"></picture>
+    <picture class="pc"><source type="image/avif" srcset="img/b-doc.avif"><img class="L bd b3" style="left:52.917%;top:30.741%;width:4.479%" src="img/b-doc.webp" alt="" width="172" height="172"></picture>
+    <picture class="pc"><source type="image/avif" srcset="img/b-books.avif"><img class="L bd b4" style="left:41.406%;top:64.63%;width:4.062%" src="img/b-books.webp" alt="" width="156" height="156"></picture>
   </div>
 </header>
 
@@ -341,7 +345,7 @@ img,svg,canvas{display:block}
   </section>
 
   <section class="cursos wide" aria-label="Cursos do Esquadrão" style="margin-top:34px">
-    <div class="chead"><h3>Escolha o <span>seu curso</span></h3><a href="https://oesquadraodeelite.com.br/cursos/" target="_blank" rel="noopener">Ver site →</a></div>
+    <div class="chead"><h2>Escolha o <span>seu curso</span></h2><a href="https://oesquadraodeelite.com.br/cursos/" target="_blank" rel="noopener">Ver site →</a></div>
     <a class="ann" href="https://assinaturas.oesquadraodeelite.com.br/?utm_source=ig&amp;utm_medium=social&amp;utm_content=link_in_bio" target="_blank" rel="noopener" data-utm aria-label="Conhecer a Assinatura Esquadrão">
       <div class="ann-txt"><div class="ann-s on"><span class="ann-k">Assinatura Esquadrão</span><h3>Todos os cursos em uma só assinatura: <b>acesso por 1 ano.</b></h3><p>Plataforma completa com a metodologia do 1º lugar, para quem quer a aprovação.</p></div><div class="ann-s"><span class="ann-k">Plataforma completa</span><h3>Cronograma, questões e IA <b>no mesmo lugar.</b></h3><p>Flashcards inteligentes, lei seca interativa, mapas mentais e simulados inéditos.</p></div><div class="ann-s"><span class="ann-k">Garantia de 7 dias</span><h3>Comece hoje com <b>acesso imediato.</b></h3><p>Assine, entre na plataforma e já siga o seu cronograma de estudos.</p></div>
         <div class="ann-dots"><i class="on"></i><i></i><i></i></div>
@@ -489,8 +493,8 @@ function card(c){
   const img=(c.yoast_head_json&&c.yoast_head_json.og_image&&c.yoast_head_json.og_image[0]&&c.yoast_head_json.og_image[0].url)||'';
   const t=esc(c.title&&c.title.rendered||'');
   const a=document.createElement('a');a.className='course';a.href=c.link;a.addEventListener('click',e=>{e.preventDefault();openC(c,img,t)});
-  a.innerHTML=`<div class="cimg">${img?`<img src="${img}" alt="" loading="lazy" decoding="async" width="320" height="180">`:''}</div><div class="cbody"><h4></h4><span class="cbtn">Ver curso</span></div>`;
-  a.querySelector('h4').textContent=t;return a}
+  a.innerHTML=`<div class="cimg">${img?`<img src="${img}" alt="" loading="lazy" decoding="async" width="320" height="180">`:''}</div><div class="cbody"><h3></h3><span class="cbtn">Ver curso</span></div>`;
+  a.querySelector('h3').textContent=t;return a}
 async function load(reset){
   if(ctrl)ctrl.abort();ctrl=new AbortController();
   if(reset){page=1;grid.innerHTML=sk(6)}else more.textContent='Carregando...';
@@ -508,7 +512,8 @@ tabs.addEventListener('click',e=>{const b=e.target.closest('.tab');if(!b)return;
 more.addEventListener('click',()=>{page++;load(false)});
 let tm;q.addEventListener('input',()=>{clearTimeout(tm);tm=setTimeout(()=>{term=q.value.trim();load(true)},450)});
 document.getElementById('csearch').addEventListener('submit',e=>{e.preventDefault();term=q.value.trim();load(true)});
-new IntersectionObserver((es,o)=>{if(es[0].isIntersecting&&!started){started=true;load(true);o.disconnect()}},{rootMargin:'400px'}).observe(grid);
+const arm=()=>new IntersectionObserver((es,o)=>{if(es[0].isIntersecting&&!started){started=true;load(true);o.disconnect()}},{rootMargin:'400px'}).observe(grid);
+document.readyState==='complete'?setTimeout(arm,300):addEventListener('load',()=>setTimeout(arm,300));
 })();
 
 /* notícias do site oficial (estilo Instituto Souto) */
