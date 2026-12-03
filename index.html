@@ -24,7 +24,7 @@
 *{box-sizing:border-box;margin:0;padding:0}
 [hidden]{display:none!important}
 html{background:var(--bg);-webkit-text-size-adjust:100%}
-body{font-family:var(--f);overflow-x:clip;color:var(--ink);background:radial-gradient(1200px 700px at 50% 0,#0a1650 0,transparent 70%),var(--bg);min-height:100vh;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+body{font-family:var(--f);overflow-x:clip;color:var(--ink);background:var(--bg);min-height:100vh;overflow-x:hidden;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
 img,svg,canvas{display:block}
 
@@ -38,7 +38,7 @@ img,svg,canvas{display:block}
 .base{inset:0;width:100%;height:100%}
 .L{display:block;height:auto}
 .fg{z-index:3}
-.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:26%;z-index:6;background:linear-gradient(transparent,var(--bg) 92%);pointer-events:none}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:38%;z-index:6;background:linear-gradient(180deg,rgba(4,9,32,0) 0%,rgba(4,9,32,.35) 35%,rgba(4,9,32,.8) 70%,#040920 100%);pointer-events:none}
 
 /* selos flutuando (recortes da arte) */
 .bd{z-index:5;animation:float 5s ease-in-out infinite;filter:drop-shadow(0 6px 14px rgba(0,0,0,.35))}
